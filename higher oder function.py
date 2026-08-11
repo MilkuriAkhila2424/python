@@ -6,7 +6,3 @@ m=list(map(x,y,z :x+y+z,l1,l2,l3))
 m=[36,39,42,45,48]
 print(m)
 
-#filter
-l="abc@k',@\/"
-f=list(filter(lambda x:not x is alpha(),s))
-

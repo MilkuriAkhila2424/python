@@ -1,0 +1,14 @@
+class c:
+    def __init__(self,name):
+        self.name=name
+    def display (self):
+        print (f"name:{self.name})
+        print ("byee")
+    def __str__ (self):
+        return f"name:{self.name}
+c1=c("Akhila")
+c1.display()
+print(1,10.15)
+str(1)
+srt(10)
+str(15)
